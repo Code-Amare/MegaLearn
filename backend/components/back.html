@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Ethiopic&display=swap" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+    <title>Back of ID Card</title>
+    <style>
+      :root {
+        --height: 250px;
+        --width: 400px;
+        --accent: #d6b36b;
+        --light-accent: #f0ce89;
+        --dark-accent: #7e5f22;
+        --primary: #0d3b56;
+        --light-primary: #104866;
+        --dark-primary: #092c3f;
+      }
+      html {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: var(--height);
+        background-color: rgb(37, 37, 37);
+      }
+      body {
+        width: var(--width);
+        height: var(--height);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: "Montserrat", system-ui;
+        font-family: "Noto Sans Ethiopic", system-ui;
+      }
+      .card-back {
+        border-radius: 10px;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(45deg, var(--dark-accent), var(--light-accent));
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        box-sizing: border-box;
+        position: relative;
+        overflow: hidden;
+      }
+      .info {
+        height: 95%;
+        align-self: flex-end;
+        display: flex;
+        flex-direction: column;
+        width: 300px;
+        margin-left: 15px;
+      }
+      .info h1 {
+        margin: 0;
+        font-size: 15px;
+        color: var(--primary);
+        font-weight: bold;
+      }
+      .info h2 {
+        margin: 2px 0;
+        font-size: 13px;
+        font-weight: bold;
+        color: var(--primary);
+        text-decoration: underline;
+      }
+      .infos p {
+        margin: 0;
+        color: var(--primary);
+        font-weight: bold;
+        font-size: 12px;
+      }
+      span {
+        font-size: 15px;
+        font-weight: 500;
+        color: var(--light-primary);
+      }
+
+      .photo-qr-bg {
+        position: absolute;
+        height: 120%;
+        width: 180px;
+        bottom: 0;
+        right: 0;
+        transform: translateX(50px) rotate(8deg);
+        transform-origin: left bottom;
+        background-color: var(--primary);
+      }
+      .images {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+
+        z-index: 1;
+        /* inset: 0; */
+        padding-right: 5px;
+        /* background-color: blue; */
+      }
+      .photo {
+        margin-bottom: 40px;
+        width: 90px;
+        height: 90px;
+        border-radius: 50%;
+      }
+      .qr {
+        width: 90px;
+        height: 90px;
+      }
+      table td {
+        font-size: 15px;
+        color: var(--primary);
+        font-weight: bold;
+      }
+      .info {
+        position: relative;
+      }
+      .sn {
+        color: var(--dark-primary);
+        font-weight: bold;
+        font-size: 13px;
+        bottom: 0;
+        left: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card-back">
+      <div class="info">
+        <h1>Amare Misgana Mekonnen | አማረ ምስጋና መኮንን</h1>
+        <h2>Student ID Card | የተማሪ መታወቂያ ካርድ</h2>
+        <table>
+          <tr>
+            <td><i class="fa-solid fa-id-card icon"></i></td>
+            <td>263</td>
+          </tr>
+          <tr>
+            <td><i class="fa-solid fa-venus-mars icon"></i></td>
+            <td>Male | ወንድ</td>
+          </tr>
+          <tr>
+            <td><i class="fa-solid fa-calendar-day icon"></i></td>
+            <td>2006-Jul-10 | 2006-ሐምሌ-10</td>
+          </tr>
+          <tr>
+            <td><i class="fa-solid fa-calendar-xmark icon"></i></td>
+            <td>2025-Oct-04 | 2025-ጥቅምት-04</td>
+          </tr>
+          <tr>
+            <td><i class="fa-solid fa-location-dot icon"></i></td>
+            <td>Shashemene</td>
+          </tr>
+        </table>
+
+        <p class="sn">SN: 46422364</p>
+      </div>
+      <div class="images">
+        <img class="photo" src="https://picsum.photos/200/300" />
+        <img class="qr" src="https://picsum.photos/300" />
+      </div>
+      <div class="photo-qr-bg"></div>
+    </div>
+  </body>
+</html>
